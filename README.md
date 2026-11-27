@@ -5,7 +5,11 @@ A collection of production-ready workflow automations and AI agents built with *
 
 ```text
 ├── README.md
-├── images/                                    # Canvas screenshots of each workflow
+├── images/
+│   ├── generating-regional-sales-reports.png
+│   ├── customer-service-agent.png
+│   ├── monitor-report-errors.png
+│   └── warehouse-order-sync.png
 └── workflows/
     ├── generating-regional-sales-reports.json
     ├── customer-service-agent.json
